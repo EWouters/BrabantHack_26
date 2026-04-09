@@ -1,0 +1,5 @@
+[2026-03-29 09:00:00] loader:start
+[2026-03-29 09:00:01] blobs:loaded=a.dat,b.dat
+[2026-03-29 09:00:02] session:loaded
+[2026-03-29 09:00:03] processing:start
+[2026-03-29 09:02:00] processing:done count=4

@@ -1,0 +1,6 @@
+[2026-03-29 09:00:00] POST http://localhost:8000/register
+[2026-03-29 09:00:10] GET http://cdn.example.com/script.js
+[2026-03-29 09:00:14] GET http://analytics.local/ping
+[2026-03-29 09:00:17] POST http://localhost:8000/heartbeat
+[2026-03-29 09:00:18] GET http://example.com/favicon.ico
+[2026-03-29 09:02:00] POST http://localhost:8000/done?count=4

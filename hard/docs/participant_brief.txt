@@ -1,0 +1,11 @@
+You are provided with a suspicious incident bundle.
+
+Your task is to reconstruct:
+1. Which files were targeted?
+2. What transformation was applied?
+3. What role did network activity play?
+4. What was the likely purpose of the program?
+5. How could affected files be restored?
+
+Perfect source reconstruction is not required.
+Focus on behaviour reconstruction from multiple incomplete sources.
