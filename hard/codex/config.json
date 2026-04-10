@@ -1,0 +1,7 @@
+{
+  "target_exts": [".pdf"],
+  "k": 42,
+  "register": "http://localhost:8000/register",
+  "done": "http://localhost:8000/done?count={count}",
+  "note": "Your files have been processed."
+}
